@@ -98,6 +98,7 @@ BundleRetentionLimit = 3
 
 ; Example content
 ; /opt/connect-supervisor/supervisor.sh
+;
 ; !/bin/bash
 ; export MY_VAR='value'
 ; export MY_HOST='db.internal.example.com'
