@@ -11,7 +11,9 @@
 #   AZURE_CLIENT_SECRET  client secret
 #   SHAREPOINT_SITE_URL  e.g. https://contoso.sharepoint.com/sites/team
 #   SHAREPOINT_FOLDER    folder in the default document library (default: "/", the root)
-
+#
+# See also https://connect-test.eoda.tech/__docs__/admin/integrations/oauth-integrations/microsoft/
+#
 library(shiny)
 library(Microsoft365R)
 
