@@ -14,8 +14,6 @@
 #
 # Site URL and folder (default "/", the root of the default document library) are set in the UI.
 #
-# See also https://connect-test.eoda.tech/__docs__/admin/integrations/oauth-integrations/microsoft/
-#
 library(shiny)
 library(Microsoft365R)
 
