@@ -1,3 +1,7 @@
+if (!requireNamespace("Microsoft365R", quietly = TRUE)) {
+  install.packages("Microsoft365R")
+}
+
 library(Microsoft365R)
 
 site <- get_sharepoint_site(
