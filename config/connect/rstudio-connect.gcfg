@@ -92,14 +92,12 @@ Executable = /opt/quarto/${QUARTO_VERSION}/bin/quarto
 
 [Applications]
 BundleRetentionLimit = 3
-
-;[Applications]
 ;Supervisor = /opt/connect-supervisor/supervisor.sh
 
 ; Example content
 ; /opt/connect-supervisor/supervisor.sh
 ;
-; !/bin/bash
+; #!/bin/bash
 ; export MY_VAR='value'
 ; export MY_HOST='db.internal.example.com'
 ; exec "$@"
