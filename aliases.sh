@@ -48,6 +48,9 @@ alias render-config-connect='envsubst < "$CONNECT_CONFIG_TPL"'
 alias diff-config-connect='render-config-connect | sudo diff -u --label /etc/rstudio-connect/rstudio-connect.gcfg --label render-config-connect /etc/rstudio-connect/rstudio-connect.gcfg -'
 alias apply-config-connect='backup-config-connect && render-config-connect | sudo tee /etc/rstudio-connect/rstudio-connect.gcfg >/dev/null'
 
+alias rscadmin="sudo /opt/rstudio-connect/bin/rscadmin"
+alias usermanager-connect="sudo /opt/rstudio-connect/bin/usermanager"
+alias list-users-connect="sudo /opt/rstudio-connect/bin/usermanager list"
 alias enc-value-connect="sudo /opt/rstudio-connect/bin/rscadmin encrypt-config-value"
 alias saml-callback-url-connect='echo "https://$FQDN/__login__/saml"'
 
