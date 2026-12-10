@@ -4,6 +4,18 @@ if (!requireNamespace("AzureAuth", quietly = TRUE)) {
 
 library(AzureAuth)
 
+test_site <- function(tok) {
+  library(Microsoft365R)
+
+  site <- get_sharepoint_site(
+    site_url = Sys.getenv("SHAREPOINT_SITE"),
+    token    = tok
+  )
+  drv <- site$get_drive()
+
+  print(drv$list_files())
+}
+
 tok <- get_azure_token(
   resource  = "https://graph.microsoft.com",
   tenant    = Sys.getenv("AZURE_TENANT_ID"),
@@ -19,3 +31,6 @@ message("aud: ", claims$aud, "\n") # should be https://graph.microsoft.com or 00
 message("tenant: ", claims$tid, "\n") # should be your tenant ID
 message("roles:")
 print(claims$roles) # should contain e.g. Sites.Read.All / Sites.ReadWrite.All
+
+
+# test_site(tok)
