@@ -1,3 +1,5 @@
+# /opt/connect-supervisor/supervisor.sh Rscript test-sharepoint-access.R
+#
 if (!requireNamespace("AzureAuth", quietly = TRUE)) {
   install.packages("AzureAuth")
 }
