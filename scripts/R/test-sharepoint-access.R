@@ -10,7 +10,7 @@ test_site <- function(tok) {
   library(Microsoft365R)
 
   site <- get_sharepoint_site(
-    site_url = Sys.getenv("SHAREPOINT_SITE"),
+    site_url = Sys.getenv("SHAREPOINT_SITE_URL"),
     token    = tok
   )
   drv <- site$get_drive()

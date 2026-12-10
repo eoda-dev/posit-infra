@@ -5,7 +5,7 @@ if (!requireNamespace("Microsoft365R", quietly = TRUE)) {
 library(Microsoft365R)
 
 site <- get_sharepoint_site(
-  site_url = Sys.getenv("SHAREPOINT_SITE"),
+  site_url = Sys.getenv("SHAREPOINT_SITE_URL"),
   tenant = Sys.getenv("AZURE_TENANT_ID"),
   app = Sys.getenv("AZURE_APP_ID"),
   password = Sys.getenv("AZURE_CLIENT_SECRET"),
