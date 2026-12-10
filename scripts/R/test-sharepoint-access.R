@@ -1,3 +1,7 @@
+if (!requireNamespace("AzureAuth", quietly = TRUE)) {
+  install.packages("AzureAuth")
+}
+
 library(AzureAuth)
 
 tok <- get_azure_token(
